@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dubai-off-plan-launches.com/gurgaon/sitemap.xml
