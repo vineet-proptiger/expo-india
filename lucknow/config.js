@@ -23,12 +23,44 @@ window.BASE_URL = window.DOMAIN_NAME.replace(/\/+$/, "");
 window.CALL_NO = "919718344024";
 window.CALL_DISPLAY = "+91 9718344024";
 window.WHATSAPP_NO = "919560582493";
-window.WHATSAPP_URL = "https://wa.me/" + window.WHATSAPP_NO + "?text=" + encodeURIComponent("Hi, I am interested in Dubai Off-Plan Properties .Please share details.");
+window.WHATSAPP_URL = "https://wa.me/" + window.WHATSAPP_NO + "?text=" + encodeURIComponent("Hi, I am interested in " + window.PROJECT_NAME + ". Please share details.");
 window._cLink = window.WHATSAPP_URL;
 
 window.GTM_ID = "GTM-575H8R87";
 
+window.GLOBAL_BUTTONS = {
+  mobileCall: "Call Now",
+  mobileEnquire: "Enquire Now",
+  mobileWhatsApp: "WhatsApp"
+};
+
 window.applyProjectConfig = function () {
+  const waBtn = document.getElementById("mobileStickyWhatsapp");
+  if (waBtn && window.WHATSAPP_NO) {
+    waBtn.href = window.WHATSAPP_URL || ("https://wa.me/" + window.WHATSAPP_NO + "?text=" + encodeURIComponent("Hi, I am interested in " + window.PROJECT_NAME + ". Please share details."));
+    const waLabel = waBtn.querySelector("span");
+    if (waLabel && window.GLOBAL_BUTTONS && window.GLOBAL_BUTTONS.mobileWhatsApp) {
+      waLabel.textContent = window.GLOBAL_BUTTONS.mobileWhatsApp;
+    }
+  }
+
+  const callBtn = document.getElementById("mobileStickyCall");
+  if (callBtn && window.CALL_NO) {
+    callBtn.href = "tel:+" + String(window.CALL_NO).replace(/^\+/, "");
+    const callLabel = callBtn.querySelector("span");
+    if (callLabel && window.GLOBAL_BUTTONS && window.GLOBAL_BUTTONS.mobileCall) {
+      callLabel.textContent = window.GLOBAL_BUTTONS.mobileCall;
+    }
+  }
+
+  const enquireBtn = document.getElementById("mobileStickyEnquire");
+  if (enquireBtn) {
+    const enquireLabel = enquireBtn.querySelector("span");
+    if (enquireLabel && window.GLOBAL_BUTTONS && window.GLOBAL_BUTTONS.mobileEnquire) {
+      enquireLabel.textContent = window.GLOBAL_BUTTONS.mobileEnquire;
+    }
+  }
+
   if (typeof window.autoPopulateTrackingForms === "function") {
     window.autoPopulateTrackingForms();
   }

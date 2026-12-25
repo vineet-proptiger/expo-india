@@ -1821,6 +1821,89 @@ form button.consent-toggle:hover {
   color: var(--deep);
 }
 
+/* Mobile Sticky Bar */
+.mobile-sticky-bar {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .mobile-sticky-bar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 900;
+    display: flex;
+    box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.14);
+  }
+
+  .msb-btn {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    padding: 10px 6px;
+    border: 0;
+    border-radius: 0;
+    text-decoration: none;
+    font-family: var(--body);
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.2;
+    cursor: pointer;
+    transition: filter 0.2s ease;
+  }
+
+  .msb-btn:active {
+    filter: brightness(0.92);
+  }
+
+  .msb-whatsapp {
+    background: #25d366;
+    color: #ffffff;
+  }
+
+  .msb-enquire {
+    background: #d8b766;
+    color: #111111;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  .msb-call {
+    background: #38bdf8;
+    color: #ffffff;
+  }
+
+  footer {
+    padding-bottom: 88px;
+  }
+
+  @keyframes msbPulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+  }
+
+  @keyframes msbRing {
+    0%, 100% { transform: rotate(0deg); }
+    20% { transform: rotate(-14deg); }
+    40% { transform: rotate(14deg); }
+    60% { transform: rotate(-10deg); }
+    80% { transform: rotate(10deg); }
+  }
+
+  .msb-pulse {
+    animation: msbPulse 2.4s ease-in-out infinite;
+  }
+
+  .msb-ring {
+    animation: msbRing 2.6s ease-in-out infinite;
+  }
+}
+
 button,
 .cta,
 .mobile-cta,
