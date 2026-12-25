@@ -154,6 +154,8 @@ document.addEventListener("input", function (e) {
 ========================================= */
 
 function showThankYouScreen(form) {
+  window.__leadSubmitted = true;
+  try { localStorage.setItem("_lsub_done", "1"); } catch (e) {}
   // Hide modal header if inside modalForm for clean, focused presentation
   if (form.id === "modalForm" || form.closest("#leadModal")) {
     const parentContainer = form.parentElement;
@@ -163,16 +165,16 @@ function showThankYouScreen(form) {
     }
   }
 
-  // Exact Sipani City Thank You UI
+  // Thank You UI (matched to Lucknow theme colors)
   form.innerHTML = `
     <div class="thank-you-screen text-center py-4" style="text-align: center; padding: 28px 16px; margin: auto; width: 100%;">
-      <div style="width: 68px; height: 68px; border-radius: 50%; background: #f4f4f4; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; border: 2px solid #111111; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);">
-        <svg style="width: 34px; height: 34px; color: #111111;" fill="none" stroke="#111111" stroke-width="2.5" viewBox="0 0 24 24">
+      <div style="width: 68px; height: 68px; border-radius: 50%; background: var(--cream, #fff6dc); display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; border: 2px solid var(--gold, #f5e1a0); box-shadow: 0 4px 20px rgba(7, 28, 56, 0.14);">
+        <svg style="width: 34px; height: 34px; color: var(--wine, #143d63);" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
         </svg>
       </div>
-      <h4 style="font-size: 24px; font-weight: 800; color: #ffffff; margin: 0 0 8px; font-family: var(--font-poppins, 'Poppins', sans-serif); letter-spacing: 0.5px; text-shadow: 0 1px 6px rgba(0, 0, 0, 0.55);">Thank You!</h4>
-      <p style="font-size: 14.5px; font-weight: 500; color: #ffffff; margin: 0; font-family: var(--font-poppins, 'Poppins', sans-serif); line-height: 1.6; text-shadow: 0 1px 6px rgba(0, 0, 0, 0.55);">Our team will contact you shortly.</p>
+      <h4 style="font-size: 24px; font-weight: 700; color: var(--wine, #143d63); margin: 0 0 8px; font-family: var(--display, 'Outfit', Arial, sans-serif); letter-spacing: 0.01em;">Thank You!</h4>
+      <p style="font-size: 14.5px; font-weight: 500; color: var(--ink, #182c43); margin: 0; font-family: var(--body, 'Manrope', Arial, sans-serif); line-height: 1.6;">Our team will contact you shortly.</p>
     </div>
   `;
 
