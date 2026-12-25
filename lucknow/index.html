@@ -1178,6 +1178,303 @@
         }
       }
 
+      /* Why Invest in Dubai Section (from gurgaon/index.html) */
+      .invest-dubai-section {
+        background: #ffffff;
+        padding: 64px 24px 72px;
+        font-family: "Roboto", sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      .invest-dubai-inner {
+        max-width: 1260px;
+        margin: 0 auto;
+      }
+      .bsre-theme-landing .invest-dubai-heading,
+      .invest-dubai-heading {
+        margin: 0 auto;
+        text-align: center;
+        color: #161515;
+        font-family: "Roboto", sans-serif;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        font-size: clamp(22px, 2.2vw, 32px);
+        line-height: 1.25;
+      }
+      .invest-dubai-grid {
+        margin-top: 38px;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 24px;
+      }
+      .invest-dubai-card {
+        display: flex;
+        flex-direction: column;
+        text-align: left;
+      }
+      .invest-dubai-img {
+        width: 100%;
+        aspect-ratio: 16 / 10;
+        object-fit: cover;
+        border-radius: 8px;
+        display: block;
+        background: #e5e7eb;
+      }
+      .invest-dubai-title {
+        margin: 14px 0 6px;
+        color: #161515;
+        font-family: "Roboto", sans-serif;
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 1.3;
+      }
+      .bsre-theme-landing .invest-dubai-desc,
+      .invest-dubai-desc {
+        margin: 0;
+        color: #374151;
+        font-family: "Roboto", sans-serif;
+        font-weight: 400;
+        font-size: 14.5px;
+        line-height: 1.52;
+      }
+      @media (max-width: 1023px) {
+        .invest-dubai-grid {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 20px;
+        }
+      }
+      @media (max-width: 639px) {
+        .invest-dubai-section {
+          padding: 44px 16px 52px !important;
+        }
+        .invest-dubai-grid {
+          grid-template-columns: 1fr;
+          gap: 20px;
+          margin-top: 26px;
+        }
+      }
+
+      /* Developer Split Section — Just Above Footer (from gurgaon/index.html) */
+      #developer {
+        border-bottom: 1px solid #e5e7eb;
+        font-family: "Roboto", sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      .dev-split-wrap {
+        display: grid;
+        grid-template-columns: 1.55fr 1fr;
+        width: 100%;
+        min-height: 540px;
+      }
+      .dev-split-left {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        background: #ffffff;
+      }
+      .dev-crypto-area {
+        flex: 1;
+        padding: 56px clamp(28px, 5vw, 76px) 52px;
+        background: radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.85) 0%, transparent 55%), radial-gradient(circle at 80% 75%, rgba(232, 222, 208, 0.65) 0%, transparent 50%), linear-gradient(135deg, #f7f3ed 0%, #efe9e0 55%, #f5f0e8 100%);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+      .bsre-theme-landing .dev-crypto-heading,
+      .dev-crypto-heading {
+        margin: 0;
+        font-family: "Roboto", sans-serif;
+        font-weight: 600;
+        color: #161515;
+        text-transform: uppercase;
+        letter-spacing: 0.03em;
+        line-height: 1.25;
+        font-size: clamp(20px, 2vw, 28px);
+      }
+      .bsre-theme-landing .dev-why-desc,
+      .dev-why-desc {
+        margin: 12px 0 0;
+        max-width: 640px;
+        color: #374151;
+        font-family: "Roboto", sans-serif;
+        font-weight: 400;
+        font-size: clamp(14.5px, 1.1vw, 16px);
+        line-height: 1.6;
+      }
+      .dev-crypto-cards {
+        margin-top: 26px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+        max-width: 620px;
+      }
+      .dev-crypto-card {
+        background: #ffffff;
+        border: 1px solid rgba(22, 21, 21, 0.06);
+        border-radius: 12px;
+        padding: 24px 18px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        gap: 6px;
+        box-shadow: 0 4px 18px rgba(0, 0, 0, 0.04);
+        transition: transform 0.25s ease, box-shadow 0.25s ease;
+      }
+      .dev-crypto-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+      }
+      .dev-stat-icon {
+        color: #161515;
+        margin-bottom: 4px;
+      }
+      .bsre-theme-landing .dev-stat-num,
+      .dev-stat-num {
+        margin: 0;
+        color: #161515;
+        font-family: "Roboto", sans-serif;
+        font-weight: 700;
+        font-size: clamp(20px, 1.65vw, 25px);
+        line-height: 1.2;
+      }
+      .bsre-theme-landing .dev-stat-lbl,
+      .dev-stat-lbl {
+        margin: 0;
+        color: #374151;
+        font-family: "Roboto", sans-serif;
+        font-weight: 400;
+        font-size: 14.5px;
+        line-height: 1.35;
+      }
+      .dev-luxury-bar {
+        background: #ffffff;
+        padding: 28px clamp(28px, 5vw, 76px);
+      }
+      .bsre-theme-landing .dev-luxury-text,
+      .dev-luxury-text {
+        margin: 0;
+        font-family: "Roboto", sans-serif;
+        font-weight: 300;
+        color: #2d3e50;
+        font-size: clamp(26px, 2.8vw, 40px);
+        line-height: 1.15;
+        letter-spacing: 0.01em;
+      }
+      .dev-split-right {
+        background: #eef1f4;
+        padding: 56px clamp(44px, 5vw, 72px);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+      .dev-form-heading {
+        margin: 0 0 28px;
+        text-align: center;
+        font-family: "Roboto", sans-serif;
+        font-weight: 500;
+        color: #1e293b;
+        text-transform: uppercase;
+        letter-spacing: 0.03em;
+        font-size: clamp(17px, 1.4vw, 21px);
+      }
+      .dev-bottom-form {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+      .dev-underline-input {
+        width: 100% !important;
+        padding: 12px 14px !important;
+        background: #ffffff !important;
+        border: 1px solid #d7d7d3 !important;
+        border-radius: 7px !important;
+        outline: none !important;
+        font-family: "Roboto", sans-serif !important;
+        font-size: 14.5px !important;
+        color: #161515 !important;
+        box-shadow: none !important;
+        box-sizing: border-box !important;
+        min-height: 46px !important;
+        transition: border-color 0.2s ease, box-shadow 0.2s ease !important;
+      }
+      .dev-underline-input::placeholder {
+        color: #717171 !important;
+        opacity: 1 !important;
+      }
+      .dev-underline-input:focus {
+        border-color: #c89116 !important;
+        box-shadow: 0 0 0 2px rgba(200, 145, 22, 0.18) !important;
+      }
+      .dev-dark-submit {
+        width: 100%;
+        margin-top: 6px;
+        padding: 14px 28px;
+        background: #c89116;
+        color: #ffffff;
+        border: none;
+        border-radius: 9999px;
+        font-family: "Roboto", sans-serif;
+        font-size: 15px;
+        font-weight: 600;
+        letter-spacing: 0.03em;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        transition: background 0.25s ease, transform 0.2s ease;
+      }
+      .dev-dark-submit:hover {
+        background: #a9750d;
+        transform: translateY(-1px);
+      }
+      .dev-bottom-form .thank-you-screen h4,
+      .dev-bottom-form .thank-you-screen p {
+        color: #161515 !important;
+        text-shadow: none !important;
+        font-family: "Roboto", sans-serif !important;
+      }
+      @media (max-width: 991px) {
+        .dev-split-wrap {
+          grid-template-columns: 1fr;
+        }
+        .dev-crypto-area {
+          padding: 36px 20px 32px;
+        }
+        .dev-crypto-cards {
+          gap: 12px;
+          margin-top: 20px;
+          max-width: 100%;
+        }
+        .dev-crypto-card {
+          padding: 20px 12px;
+        }
+        .dev-luxury-bar {
+          padding: 20px;
+        }
+        .dev-split-right {
+          padding: 36px 20px;
+        }
+      }
+
+      /* Footer Logo Lockup */
+      .lilac-footer-brand {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 22px;
+      }
+      .lilac-brand-lockup {
+        width: min(200px, 64vw);
+        max-width: 100%;
+        height: auto;
+        display: block;
+        background: #ffffff;
+        padding: 9px 16px;
+        border-radius: 8px;
+      }
+
       /* Replaced Site Footer (Disclaimer & Privacy Policy) */
       .site-footer {
         background: #161515;
@@ -1764,6 +2061,206 @@
         </div>
       </section>
 
+      <!-- Why Invest in Dubai Section (from gurgaon/index.html) -->
+      <section id="why-invest" class="invest-dubai-section">
+        <div class="invest-dubai-inner">
+          <h2 class="invest-dubai-heading">WHY INVEST IN DUBAI?</h2>
+          <div class="invest-dubai-grid">
+            <div class="invest-dubai-card">
+              <img src="images/gallery/g1.webp" data-config-src="gallery1" alt="Higher Rental Yields" width="280" height="170" class="invest-dubai-img" loading="lazy" decoding="async" />
+              <h3 class="invest-dubai-title">Higher Rental Yields</h3>
+              <p class="invest-dubai-desc">Investors can earn rental yields of up to 8-10%** annually, surpassing many global markets.</p>
+            </div>
+            <div class="invest-dubai-card">
+              <img src="images/gallery/g2.webp" data-config-src="gallery2" alt="Zero Taxes" width="280" height="170" class="invest-dubai-img" loading="lazy" decoding="async" />
+              <h3 class="invest-dubai-title">Zero Taxes</h3>
+              <p class="invest-dubai-desc">The UAE offers zero income, capital gains, and wealth tax, maximising returns for investors.</p>
+            </div>
+            <div class="invest-dubai-card">
+              <img src="images/gallery/g3.webp" data-config-src="gallery3" alt="Premium Healthcare" width="280" height="170" class="invest-dubai-img" loading="lazy" decoding="async" />
+              <h3 class="invest-dubai-title">Premium Healthcare</h3>
+              <p class="invest-dubai-desc">With strong healthcare investments, the city is ideal for supporting your health and wellbeing.</p>
+            </div>
+            <div class="invest-dubai-card">
+              <img src="images/gallery/g4.webp" data-config-src="gallery4" alt="World Class Education" width="280" height="170" class="invest-dubai-img" loading="lazy" decoding="async" />
+              <h3 class="invest-dubai-title">World Class Education</h3>
+              <p class="invest-dubai-desc">Dubai offers top-tier schools and universities with globally recognized curricula, ideal for families and expatriates.</p>
+            </div>
+            <div class="invest-dubai-card">
+              <img src="images/gallery/g5.webp" data-config-src="gallery5" alt="Entertainment Hub" width="280" height="170" class="invest-dubai-img" loading="lazy" decoding="async" />
+              <h3 class="invest-dubai-title">Entertainment Hub</h3>
+              <p class="invest-dubai-desc">From iconic landmarks to theme parks and cultural events, Dubai is a world-class entertainment destination.</p>
+            </div>
+            <div class="invest-dubai-card">
+              <img src="images/gallery/g6.webp" data-config-src="gallery6" alt="UAE Golden Visa" width="280" height="170" class="invest-dubai-img" loading="lazy" decoding="async" />
+              <h3 class="invest-dubai-title">UAE Golden Visa</h3>
+              <p class="invest-dubai-desc">Real estate investments in Dubai can grant you long-term residency and exclusive Golden Visa benefits.</p>
+            </div>
+            <div class="invest-dubai-card">
+              <img src="images/gallery/g7.webp" data-config-src="gallery7" alt="Communal Safety" width="280" height="170" class="invest-dubai-img" loading="lazy" decoding="async" />
+              <h3 class="invest-dubai-title">Communal Safety</h3>
+              <p class="invest-dubai-desc">The UAE ranks among the world's safest nations, with a well-developed, effective law enforcement system.</p>
+            </div>
+            <div class="invest-dubai-card">
+              <img src="images/gallery/g8.webp" data-config-src="gallery8" alt="Touristic Appeal" width="280" height="170" class="invest-dubai-img" loading="lazy" decoding="async" />
+              <h3 class="invest-dubai-title">Touristic Appeal</h3>
+              <p class="invest-dubai-desc">Dubai's iconic landmarks, luxury shopping, and vibrant culture make it a top global tourist destination.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Developer Split Section — Just Above Footer (from gurgaon/index.html) -->
+      <section id="developer">
+        <div class="dev-split-wrap">
+          <!-- Left — Why 3 Developers + Stats + Live the luxury -->
+          <div class="dev-split-left">
+            <div class="dev-crypto-area">
+              <h2 class="dev-crypto-heading">
+                WHY DUBAI?
+              </h2>
+              <p class="dev-why-desc">
+                A global destination for luxury living and real estate investment, Dubai offers iconic developments, world-class infrastructure, tax-efficient property ownership and attractive rental potential. Explore a curated selection of premium residences by DAMAC, Danube and Azizi across Dubai&rsquo;s most sought-after locations.
+              </p>
+              <div class="dev-crypto-cards">
+                <div class="dev-crypto-card">
+                  <svg class="dev-stat-icon" width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M8 22L24 9l16 13v16a3 3 0 0 1-3 3H11a3 3 0 0 1-3-3V22z"/>
+                    <path d="M19 41V27a5 5 0 0 1 10 0v14"/>
+                  </svg>
+                  <p class="dev-stat-num">50,000+</p>
+                  <p class="dev-stat-lbl">Homes delivered*</p>
+                </div>
+                <div class="dev-crypto-card">
+                  <svg class="dev-stat-icon" width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="16" y="7" width="16" height="34" rx="1"/>
+                    <path d="M21 14h2M25 14h2M21 20h2M25 20h2M21 26h2M25 26h2M22 41v-7h4v7"/>
+                    <path d="M10 41v-8M10 33a4 4 0 1 1 0-8 4 4 0 0 1 0 8zM38 41v-8M38 33a4 4 0 1 1 0-8 4 4 0 0 1 0 8z"/>
+                    <path d="M6 41h36"/>
+                  </svg>
+                  <p class="dev-stat-num">54,000+</p>
+                  <p class="dev-stat-lbl">In planning and progress*</p>
+                </div>
+                <div class="dev-crypto-card">
+                  <svg class="dev-stat-icon" width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M14 9h20v12a10 10 0 0 1-20 0V9z"/>
+                    <path d="M14 13H9a4 4 0 0 0 4 5h1M34 13h5a4 4 0 0 1-4 5h-1"/>
+                    <path d="M24 31v7M17 41h14M19 38h10"/>
+                    <path d="M24 14l1.5 3.1 3.4.5-2.5 2.4.6 3.4L24 21.8l-3 1.6.6-3.4-2.5-2.4 3.4-.5L24 14z"/>
+                  </svg>
+                  <p class="dev-stat-num">100+</p>
+                  <p class="dev-stat-lbl">Awards received</p>
+                </div>
+                <div class="dev-crypto-card">
+                  <svg class="dev-stat-icon" width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="22" cy="25" r="14"/>
+                    <path d="M8 25h28M22 11c4 4 6 9 6 14s-2 10-6 14c-4-4-6-9-6-14s2-10 6-14z"/>
+                    <path d="M35 19c3.5-3.5 5-6.5 5-9a5 5 0 0 0-10 0c0 2.5 1.5 5.5 5 9z"/>
+                    <circle cx="35" cy="10" r="1.5" fill="currentColor"/>
+                  </svg>
+                  <p class="dev-stat-num">9</p>
+                  <p class="dev-stat-lbl">Countries</p>
+                </div>
+              </div>
+            </div>
+            <div class="dev-luxury-bar">
+              <p class="dev-luxury-text">Live the luxury</p>
+            </div>
+          </div>
+
+          <!-- Right — Contact Form (Original Fields 100% Intact) -->
+          <div class="dev-split-right">
+            <h3 class="dev-form-heading">DISCOVER YOUR NEXT ADDRESS</h3>
+
+            <form
+              id="developerBottomForm"
+              class="rs-lead-form dev-bottom-form"
+              method="POST"
+              action="/submit-lead"
+              data-endpoint="/submit-lead"
+              novalidate
+              onsubmit="return window.RSLeadSubmit ? RSLeadSubmit(this, event) : true;"
+            >
+              <!-- Original Hidden Inputs (Unchanged) -->
+              <input type="hidden" name="form_name" value="Developer Section Form" />
+              <input type="hidden" name="recaptcha_token" class="recaptcha_token" />
+              <input type="hidden" name="country" value="india" />
+              <input type="hidden" name="country_code" value="+91" />
+              <input type="hidden" name="utm_source" />
+              <input type="hidden" name="utm_medium" />
+              <input type="hidden" name="utm_campaign" />
+              <input type="hidden" name="utm_term" />
+              <input type="hidden" name="utm_content" />
+              <input type="hidden" name="gclid" />
+              <input type="hidden" name="gbraid" />
+              <input type="hidden" name="wbraid" />
+              <input type="hidden" name="fbclid" />
+              <input type="hidden" name="device" />
+              <input type="hidden" name="referrer" />
+              <input type="hidden" name="Ipaddress" />
+              <input type="hidden" name="landing_page" />
+              <input type="hidden" name="projectId" value="" />
+              <input type="hidden" name="city" value="" />
+              <input type="hidden" name="sheet_name" value="" />
+              <input type="hidden" name="secret" value="" />
+              <input type="hidden" name="projectName" value="" />
+
+              <!-- Honeypot -->
+              <div style="position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden;">
+                <label>Do not fill this field</label>
+                <input type="text" name="website" tabindex="-1" autocomplete="off" />
+              </div>
+
+              <div>
+                <input
+                  name="fullname"
+                  type="text"
+                  required
+                  pattern="^[A-Za-z\s]+$"
+                  placeholder="Full Name *"
+                  class="dev-underline-input"
+                />
+              </div>
+
+              <div>
+                <input
+                  name="email"
+                  type="email"
+                  placeholder="Email Id (optional)"
+                  class="dev-underline-input"
+                />
+              </div>
+
+              <div>
+                <input
+                  name="phone"
+                  type="tel"
+                  required
+                  pattern="[0-9]{10}"
+                  maxlength="10"
+                  placeholder="Phone *"
+                  class="dev-underline-input"
+                />
+              </div>
+
+              <!-- Validation Status Msg -->
+              <div data-form-message style="text-align: center; font-size: 14px; font-weight: 600; color: #a32d28;"></div>
+
+              <label style="display: flex; align-items: flex-start; gap: 8px; cursor: pointer;">
+                <input type="checkbox" required checked style="accent-color: #c89116; margin-top: 2px; flex-shrink: 0;" />
+                <span style="font-size: 11.5px; color: #475569; font-family: 'Roboto', sans-serif; line-height: 1.45;">
+                  I authorize the developer &amp; its representatives to contact me via Email / SMS / WhatsApp / Call.
+                </span>
+              </label>
+
+              <button type="submit" class="dev-dark-submit">
+                <span class="dev-submit-text">Get a call back!</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+
       <!-- Footer CTA Section (Commented out as requested) -->
       <!--
       <footer class="bsl-wrap">
@@ -1782,9 +2279,17 @@
       -->
     </main>
 
-    <!-- Footer with Original Disclaimer & Privacy Policy (from gurgaon/index.html) -->
+    <!-- Footer with Original Logo Lockup, Disclaimer & Privacy Policy (from gurgaon/index.html) -->
     <footer class="site-footer">
       <div class="site-footer-inner">
+        <div class="lilac-footer-brand">
+          <img
+            src="images/logo/proptiger-logo.png"
+            data-config-src="brandLockup"
+            alt="PropTiger Aurum"
+            class="lilac-brand-lockup"
+          />
+        </div>
         <p class="site-footer-disclaimer">
           <strong>Disclaimer:</strong> This is not the official website of the developer. The information depicted herein, including master plans, floor plans, furniture layout, fittings, illustrations, specifications, designs, dimensions, rendered views, colours, amenities and facilities etc., are subject to change without notification as may be required by the relevant authorities or the Developer's architect. This advertisement is an invitation to offer and shall not be construed as an offer or contract. * Prices subject to change without notice. All taxes extra as applicable.
         </p>

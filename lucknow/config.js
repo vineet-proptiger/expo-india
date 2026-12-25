@@ -15,13 +15,13 @@ window.THEME_COLORS = {
 // ===============================================================
 // 2. Backend API & Google Sheet Settings & Project Variables
 // ===============================================================
-window.PROJECT_ID = "3528554";
-window.PROJECT_NAME = "Dubai";
+window.PROJECT_ID = "3294404";
+window.PROJECT_NAME = "Expo India";
 window.DEVELOPER_NAME = "DAMAC,Danube And Azizi Developments";
 window.CITY_ID = "1";
-window.CITY_DISPLAY = "Gurgaon";
-window.CITY_SLUG = "gurgaon";
-window.PROJECT_LOCATION = "Gurgaon";
+window.CITY_DISPLAY = "Lucknow";
+window.CITY_SLUG = "lucknow";
+window.PROJECT_LOCATION = "Lucknow";
 window.PROJECT_PRICE = "₹1.8 Cr*";
 window.PROJECT_CONFIG = "";
 window.PROJECT_STATUS = "New Launch";
@@ -39,9 +39,9 @@ window.UNIT_2_SIZE = "970-1155 Sq.Ft.";
 window.UNIT_2_PRICE = "Ask For Price";
 
 window.MAP_EMBED_URL = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7539.434027655441!2d72.99967779213172!3d19.12006657837504!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c1004093bc93%3A0x1cb5681c3f264d68!2sTata%20Orbis%20Ghansoli!5e0!3m2!1sen!2sin!4v1796791298304!5m2!1sen!2sin";
-window.MAP_LABEL = "Guragaon";
+window.MAP_LABEL = "Lucknow";
 
-window.SHEET_NAME = "Gurgaon";
+window.SHEET_NAME = "Lucknow";
 window.SECRET_KEY = "6c7f9ad8b2a1e0f4d5a8c0b9f6e2a4d190";
 
 window.SHEET_WEBHOOK = "https://script.google.com/macros/s/AKfycbw2MGrCI0lVGZZD049RrqM52ubNIHHZLzuk7mIg9KMVacJREV9sw05jnPMvT5OeNtWt/exec";
@@ -61,7 +61,7 @@ window.LOGO_IMAGE = "images/logo/Black-Swan-1.png";
 
 window.IMAGES = {
   logo: window.LOGO_IMAGE,
-  brandLockup: "images/logo/Black-Swan-1.png",
+  brandLockup: "images/logo/proptiger-logo.png",
   banner1: "images/hero/uae-dubai-skyline-sunset.jpg",
   launch1: "images/launches/golf-vale-emaar-south.jpg",
   launch2: "images/launches/shahrukhz-residences-danube.jpg",
@@ -70,7 +70,15 @@ window.IMAGES = {
   location1: "images/location/golf-vale.jpg",
   location2: "images/location/shahrukhz-residences.jpg",
   location3: "images/location/damac-district.png",
-  location4: "images/location/damac-islands-2.jpg"
+  location4: "images/location/damac-islands-2.jpg",
+  gallery1: "images/gallery/g1.webp",
+  gallery2: "images/gallery/g2.webp",
+  gallery3: "images/gallery/g3.webp",
+  gallery4: "images/gallery/g4.webp",
+  gallery5: "images/gallery/g5.webp",
+  gallery6: "images/gallery/g6.webp",
+  gallery7: "images/gallery/g7.webp",
+  gallery8: "images/gallery/g8.webp"
 };
 
 // Gallery & Amenities Text Labels)
