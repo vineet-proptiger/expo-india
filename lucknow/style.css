@@ -1141,6 +1141,37 @@ input.is-invalid {
   margin-bottom: 2px;
 }
 
+.hero-form-wrap {
+  width: 100%;
+  max-width: 440px;
+  justify-self: end;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-top: -24px;
+}
+
+.hero-dev-logos {
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+.hero-dev-logos img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 54px;
+  object-fit: contain;
+  transform: scale(1.03);
+  transform-origin: center;
+}
+
 .hero form {
   width: 100%;
   max-width: 440px;
@@ -1262,7 +1293,7 @@ input.is-invalid {
   .hero {
     grid-template-columns: minmax(0, 1fr);
     padding: 52px 20px 36px;
-    gap: 26px;
+    gap: 0;
     background-color: #051426;
     background-image:
       linear-gradient(180deg, rgba(5, 20, 38, 0.45) 0%, rgba(7, 28, 56, 0.72) 40%, rgba(5, 20, 38, 0.96) 72%, rgba(5, 20, 38, 0.98) 100%),
@@ -1294,13 +1325,28 @@ input.is-invalid {
     justify-content: center;
     width: 100%;
     max-width: 360px;
-    margin: 0 auto 18px;
+    margin: 0 auto 8px;
     gap: 14px 20px;
   }
 
   .hero .event div + div {
     border-left: 1px solid rgba(245, 225, 160, 0.35);
     padding-left: 20px;
+  }
+
+  .hero-form-wrap {
+    justify-self: center;
+    max-width: 440px;
+    gap: 6px;
+    margin-top: -12px;
+  }
+
+  .hero-dev-logos {
+    padding: 0;
+  }
+
+  .hero-dev-logos img {
+    max-height: 48px;
   }
 
   .hero form {

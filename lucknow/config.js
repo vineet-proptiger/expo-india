@@ -10,7 +10,7 @@ window.PROJECT_CONFIG = "";
 window.PROJECT_STATUS = "New Launch";
 window.RERA_NO = "PR1331012601575";
 
-window.SHEET_NAME = "Lucknow";
+window.SHEET_NAME = "Gurgaon";
 window.SECRET_KEY = "6c7f9ad8b2a1e0f4d5a8c0b9f6e2a4d190";
 
 window.SHEET_WEBHOOK = "https://script.google.com/macros/s/AKfycbw2MGrCI0lVGZZD049RrqM52ubNIHHZLzuk7mIg9KMVacJREV9sw05jnPMvT5OeNtWt/exec";
@@ -20,8 +20,8 @@ window.DOMAIN_NAME = "https://dubai-property-expo-india.com";
 window.SITE_URL = window.DOMAIN_NAME;
 window.BASE_URL = window.DOMAIN_NAME.replace(/\/+$/, "");
 
-window.CALL_NO = "919718344024";
-window.CALL_DISPLAY = "+91 9718344024";
+window.CALL_NO = "919999422442";
+window.CALL_DISPLAY = "+91 9999422442";
 window.WHATSAPP_NO = "919560582493";
 window.WHATSAPP_URL = "https://wa.me/" + window.WHATSAPP_NO + "?text=" + encodeURIComponent("Hi, I am interested in " + window.PROJECT_NAME + ". Please share details.");
 window._cLink = window.WHATSAPP_URL;
