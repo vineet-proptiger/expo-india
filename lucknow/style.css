@@ -1912,15 +1912,15 @@ form button.consent-toggle:hover {
   }
 
   .msb-enquire {
-    background: #d8b766;
-    color: #111111;
+    background: linear-gradient(90deg, #c6a35e 0%, #f5e1a0 50%, #c19d57 100%);
+    color: #071c38;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.04em;
   }
 
   .msb-call {
-    background: #38bdf8;
+    background: #071c38;
     color: #ffffff;
   }
 
