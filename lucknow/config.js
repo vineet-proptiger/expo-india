@@ -10,7 +10,7 @@ window.PROJECT_CONFIG = "";
 window.PROJECT_STATUS = "New Launch";
 window.RERA_NO = "PR1331012601575";
 
-window.SHEET_NAME = "Gurgaon";
+window.SHEET_NAME = "Lucknow";
 window.SECRET_KEY = "6c7f9ad8b2a1e0f4d5a8c0b9f6e2a4d190";
 
 window.SHEET_WEBHOOK = "https://script.google.com/macros/s/AKfycbw2MGrCI0lVGZZD049RrqM52ubNIHHZLzuk7mIg9KMVacJREV9sw05jnPMvT5OeNtWt/exec";
